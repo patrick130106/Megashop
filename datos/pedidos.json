@@ -1,0 +1,3522 @@
+[
+  {
+    "_id": "PED00001",
+    "cliente_id": "CLI0018",
+    "fecha_pedido": "2026-01-02T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 2,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.0,
+    "costo_envio": 4.9,
+    "total": 158.9,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 1"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-01-02T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00002",
+    "cliente_id": "CLI0035",
+    "fecha_pedido": "2026-01-03T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 292.9,
+    "costo_envio": 6.9,
+    "total": 299.8,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 2"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-01-03T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-01-03T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00003",
+    "cliente_id": "CLI0052",
+    "fecha_pedido": "2026-01-04T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 49.9,
+    "costo_envio": 0.0,
+    "total": 49.9,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 3"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-01-04T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-01-04T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00004",
+    "cliente_id": "CLI0069",
+    "fecha_pedido": "2026-01-05T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 407.7,
+    "costo_envio": 4.9,
+    "total": 412.6,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 4"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-01-05T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-01-05T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00005",
+    "cliente_id": "CLI0086",
+    "fecha_pedido": "2026-01-06T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 428.5,
+    "costo_envio": 6.9,
+    "total": 435.4,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 5"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-01-06T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-01-06T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00006",
+    "cliente_id": "CLI0103",
+    "fecha_pedido": "2026-01-07T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 119.0,
+    "costo_envio": 0.0,
+    "total": 119.0,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 6"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-01-07T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00007",
+    "cliente_id": "CLI0120",
+    "fecha_pedido": "2026-01-08T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 113.3,
+    "costo_envio": 4.9,
+    "total": 118.2,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 7"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-01-08T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-01-08T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00008",
+    "cliente_id": "CLI0017",
+    "fecha_pedido": "2026-01-09T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 208.3,
+    "costo_envio": 6.9,
+    "total": 215.2,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 8"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-01-09T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-01-09T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00009",
+    "cliente_id": "CLI0034",
+    "fecha_pedido": "2026-01-10T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 35.0,
+    "costo_envio": 0.0,
+    "total": 35.0,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 9"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-01-10T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-01-10T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00010",
+    "cliente_id": "CLI0051",
+    "fecha_pedido": "2026-02-11T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 306.8,
+    "costo_envio": 4.9,
+    "total": 311.7,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 10"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-02-11T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-02-11T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00011",
+    "cliente_id": "CLI0068",
+    "fecha_pedido": "2026-02-12T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 534.9,
+    "costo_envio": 6.9,
+    "total": 541.8,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 11"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-02-12T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00012",
+    "cliente_id": "CLI0085",
+    "fecha_pedido": "2026-02-13T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 89.9,
+    "costo_envio": 0.0,
+    "total": 89.9,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 12"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-02-13T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-02-13T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00013",
+    "cliente_id": "CLI0102",
+    "fecha_pedido": "2026-02-14T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 297.7,
+    "costo_envio": 4.9,
+    "total": 302.6,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 13"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-02-14T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-02-14T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00014",
+    "cliente_id": "CLI0119",
+    "fecha_pedido": "2026-02-15T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.2,
+    "costo_envio": 6.9,
+    "total": 161.1,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 14"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-02-15T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-02-15T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00015",
+    "cliente_id": "CLI0016",
+    "fecha_pedido": "2026-02-16T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 24.5,
+    "costo_envio": 0.0,
+    "total": 24.5,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 15"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-02-16T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-02-16T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00016",
+    "cliente_id": "CLI0033",
+    "fecha_pedido": "2026-02-17T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 3,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 219.7,
+    "costo_envio": 4.9,
+    "total": 224.6,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 16"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-02-17T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00017",
+    "cliente_id": "CLI0050",
+    "fecha_pedido": "2026-02-18T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 3,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 1,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 2,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 398.5,
+    "costo_envio": 6.9,
+    "total": 405.4,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 17"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-02-18T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-02-18T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00018",
+    "cliente_id": "CLI0067",
+    "fecha_pedido": "2026-02-19T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 1,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 69.0,
+    "costo_envio": 0.0,
+    "total": 69.0,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 18"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-02-19T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-02-19T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00019",
+    "cliente_id": "CLI0084",
+    "fecha_pedido": "2026-03-20T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 2,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 3,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 536.8,
+    "costo_envio": 4.9,
+    "total": 541.7,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 19"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-03-20T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-03-20T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00020",
+    "cliente_id": "CLI0101",
+    "fecha_pedido": "2026-03-21T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 3,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 1,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 2,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 425.9,
+    "costo_envio": 6.9,
+    "total": 432.8,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 20"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-03-21T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-03-21T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00021",
+    "cliente_id": "CLI0118",
+    "fecha_pedido": "2026-03-22T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 1,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 19.9,
+    "costo_envio": 0.0,
+    "total": 19.9,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 21"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-03-22T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00022",
+    "cliente_id": "CLI0015",
+    "fecha_pedido": "2026-03-23T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 2,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.0,
+    "costo_envio": 4.9,
+    "total": 158.9,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 22"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-03-23T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-03-23T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00023",
+    "cliente_id": "CLI0032",
+    "fecha_pedido": "2026-03-24T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 292.9,
+    "costo_envio": 6.9,
+    "total": 299.8,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 23"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-03-24T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-03-24T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00024",
+    "cliente_id": "CLI0049",
+    "fecha_pedido": "2026-03-25T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 49.9,
+    "costo_envio": 0.0,
+    "total": 49.9,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 24"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-03-25T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-03-25T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00025",
+    "cliente_id": "CLI0066",
+    "fecha_pedido": "2026-03-26T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 407.7,
+    "costo_envio": 4.9,
+    "total": 412.6,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 25"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-03-26T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-03-26T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00026",
+    "cliente_id": "CLI0083",
+    "fecha_pedido": "2026-03-27T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 428.5,
+    "costo_envio": 6.9,
+    "total": 435.4,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 26"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-03-27T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00027",
+    "cliente_id": "CLI0100",
+    "fecha_pedido": "2026-03-01T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 119.0,
+    "costo_envio": 0.0,
+    "total": 119.0,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 27"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-03-01T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-03-01T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00028",
+    "cliente_id": "CLI0117",
+    "fecha_pedido": "2026-04-02T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 113.3,
+    "costo_envio": 4.9,
+    "total": 118.2,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 28"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-04-02T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-04-02T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00029",
+    "cliente_id": "CLI0014",
+    "fecha_pedido": "2026-04-03T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 208.3,
+    "costo_envio": 6.9,
+    "total": 215.2,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 29"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-04-03T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-04-03T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00030",
+    "cliente_id": "CLI0031",
+    "fecha_pedido": "2026-04-04T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 35.0,
+    "costo_envio": 0.0,
+    "total": 35.0,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 30"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-04-04T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-04-04T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00031",
+    "cliente_id": "CLI0048",
+    "fecha_pedido": "2026-04-05T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 306.8,
+    "costo_envio": 4.9,
+    "total": 311.7,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 31"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-04-05T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00032",
+    "cliente_id": "CLI0065",
+    "fecha_pedido": "2026-04-06T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 534.9,
+    "costo_envio": 6.9,
+    "total": 541.8,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 32"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-04-06T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-04-06T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00033",
+    "cliente_id": "CLI0082",
+    "fecha_pedido": "2026-04-07T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 89.9,
+    "costo_envio": 0.0,
+    "total": 89.9,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 33"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-04-07T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-04-07T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00034",
+    "cliente_id": "CLI0099",
+    "fecha_pedido": "2026-04-08T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 297.7,
+    "costo_envio": 4.9,
+    "total": 302.6,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 34"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-04-08T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-04-08T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00035",
+    "cliente_id": "CLI0116",
+    "fecha_pedido": "2026-04-09T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.2,
+    "costo_envio": 6.9,
+    "total": 161.1,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 35"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-04-09T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-04-09T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00036",
+    "cliente_id": "CLI0013",
+    "fecha_pedido": "2026-04-10T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 24.5,
+    "costo_envio": 0.0,
+    "total": 24.5,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 36"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-04-10T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00037",
+    "cliente_id": "CLI0030",
+    "fecha_pedido": "2026-05-11T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 3,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 219.7,
+    "costo_envio": 4.9,
+    "total": 224.6,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 37"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-05-11T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-05-11T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00038",
+    "cliente_id": "CLI0047",
+    "fecha_pedido": "2026-05-12T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 3,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 1,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 2,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 398.5,
+    "costo_envio": 6.9,
+    "total": 405.4,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 38"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-05-12T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-05-12T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00039",
+    "cliente_id": "CLI0064",
+    "fecha_pedido": "2026-05-13T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 1,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 69.0,
+    "costo_envio": 0.0,
+    "total": 69.0,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 39"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-05-13T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-05-13T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00040",
+    "cliente_id": "CLI0081",
+    "fecha_pedido": "2026-05-14T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 2,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 3,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 536.8,
+    "costo_envio": 4.9,
+    "total": 541.7,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 40"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-05-14T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-05-14T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00041",
+    "cliente_id": "CLI0098",
+    "fecha_pedido": "2026-05-15T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 3,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 1,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 2,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 425.9,
+    "costo_envio": 6.9,
+    "total": 432.8,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 41"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-05-15T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00042",
+    "cliente_id": "CLI0115",
+    "fecha_pedido": "2026-05-16T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 1,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 19.9,
+    "costo_envio": 0.0,
+    "total": 19.9,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 42"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-05-16T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-05-16T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00043",
+    "cliente_id": "CLI0012",
+    "fecha_pedido": "2026-05-17T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 2,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.0,
+    "costo_envio": 4.9,
+    "total": 158.9,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 43"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-05-17T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-05-17T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00044",
+    "cliente_id": "CLI0029",
+    "fecha_pedido": "2026-05-18T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 292.9,
+    "costo_envio": 6.9,
+    "total": 299.8,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 44"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-05-18T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-05-18T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00045",
+    "cliente_id": "CLI0046",
+    "fecha_pedido": "2026-05-19T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 49.9,
+    "costo_envio": 0.0,
+    "total": 49.9,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 45"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-05-19T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-05-19T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00046",
+    "cliente_id": "CLI0063",
+    "fecha_pedido": "2026-06-20T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 407.7,
+    "costo_envio": 4.9,
+    "total": 412.6,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 46"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-06-20T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00047",
+    "cliente_id": "CLI0080",
+    "fecha_pedido": "2026-06-21T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 428.5,
+    "costo_envio": 6.9,
+    "total": 435.4,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 47"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-06-21T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-06-21T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00048",
+    "cliente_id": "CLI0097",
+    "fecha_pedido": "2026-06-22T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 119.0,
+    "costo_envio": 0.0,
+    "total": 119.0,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 48"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-06-22T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-06-22T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00049",
+    "cliente_id": "CLI0114",
+    "fecha_pedido": "2026-06-23T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 113.3,
+    "costo_envio": 4.9,
+    "total": 118.2,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 49"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-06-23T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-06-23T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00050",
+    "cliente_id": "CLI0011",
+    "fecha_pedido": "2026-06-24T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 208.3,
+    "costo_envio": 6.9,
+    "total": 215.2,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 50"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-06-24T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-06-24T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00051",
+    "cliente_id": "CLI0028",
+    "fecha_pedido": "2026-06-25T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 35.0,
+    "costo_envio": 0.0,
+    "total": 35.0,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 51"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-06-25T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00052",
+    "cliente_id": "CLI0045",
+    "fecha_pedido": "2026-06-26T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 306.8,
+    "costo_envio": 4.9,
+    "total": 311.7,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 52"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-06-26T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-06-26T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00053",
+    "cliente_id": "CLI0062",
+    "fecha_pedido": "2026-06-27T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 534.9,
+    "costo_envio": 6.9,
+    "total": 541.8,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 53"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-06-27T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-06-27T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00054",
+    "cliente_id": "CLI0079",
+    "fecha_pedido": "2026-06-01T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 89.9,
+    "costo_envio": 0.0,
+    "total": 89.9,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 54"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-06-01T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-06-01T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00055",
+    "cliente_id": "CLI0096",
+    "fecha_pedido": "2026-07-02T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 297.7,
+    "costo_envio": 4.9,
+    "total": 302.6,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 55"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-07-02T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-07-02T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00056",
+    "cliente_id": "CLI0113",
+    "fecha_pedido": "2026-07-03T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.2,
+    "costo_envio": 6.9,
+    "total": 161.1,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 56"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-07-03T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00057",
+    "cliente_id": "CLI0010",
+    "fecha_pedido": "2026-07-04T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 24.5,
+    "costo_envio": 0.0,
+    "total": 24.5,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 57"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-07-04T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-07-04T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00058",
+    "cliente_id": "CLI0027",
+    "fecha_pedido": "2026-07-05T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 3,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 219.7,
+    "costo_envio": 4.9,
+    "total": 224.6,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 58"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-07-05T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-07-05T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00059",
+    "cliente_id": "CLI0044",
+    "fecha_pedido": "2026-07-06T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 3,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 1,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 2,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 398.5,
+    "costo_envio": 6.9,
+    "total": 405.4,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 59"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-07-06T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-07-06T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00060",
+    "cliente_id": "CLI0061",
+    "fecha_pedido": "2026-07-07T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 1,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 69.0,
+    "costo_envio": 0.0,
+    "total": 69.0,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 60"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-07-07T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-07-07T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00061",
+    "cliente_id": "CLI0078",
+    "fecha_pedido": "2026-07-08T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 2,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 3,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 536.8,
+    "costo_envio": 4.9,
+    "total": 541.7,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 61"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-07-08T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00062",
+    "cliente_id": "CLI0095",
+    "fecha_pedido": "2026-07-09T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 3,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 1,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 2,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 425.9,
+    "costo_envio": 6.9,
+    "total": 432.8,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 62"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-07-09T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-07-09T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00063",
+    "cliente_id": "CLI0112",
+    "fecha_pedido": "2026-07-10T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 1,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 19.9,
+    "costo_envio": 0.0,
+    "total": 19.9,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 63"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-07-10T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-07-10T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00064",
+    "cliente_id": "CLI0009",
+    "fecha_pedido": "2026-08-11T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 2,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.0,
+    "costo_envio": 4.9,
+    "total": 158.9,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 64"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-08-11T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-08-11T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00065",
+    "cliente_id": "CLI0026",
+    "fecha_pedido": "2026-08-12T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 292.9,
+    "costo_envio": 6.9,
+    "total": 299.8,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 65"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-08-12T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-08-12T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00066",
+    "cliente_id": "CLI0043",
+    "fecha_pedido": "2026-08-13T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 49.9,
+    "costo_envio": 0.0,
+    "total": 49.9,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 66"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-08-13T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00067",
+    "cliente_id": "CLI0060",
+    "fecha_pedido": "2026-08-14T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 407.7,
+    "costo_envio": 4.9,
+    "total": 412.6,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 67"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-08-14T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-08-14T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00068",
+    "cliente_id": "CLI0077",
+    "fecha_pedido": "2026-08-15T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 428.5,
+    "costo_envio": 6.9,
+    "total": 435.4,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 68"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-08-15T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-08-15T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00069",
+    "cliente_id": "CLI0094",
+    "fecha_pedido": "2026-08-16T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 119.0,
+    "costo_envio": 0.0,
+    "total": 119.0,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 69"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-08-16T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-08-16T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00070",
+    "cliente_id": "CLI0111",
+    "fecha_pedido": "2026-08-17T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 113.3,
+    "costo_envio": 4.9,
+    "total": 118.2,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 70"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-08-17T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-08-17T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00071",
+    "cliente_id": "CLI0008",
+    "fecha_pedido": "2026-08-18T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 208.3,
+    "costo_envio": 6.9,
+    "total": 215.2,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 71"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-08-18T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00072",
+    "cliente_id": "CLI0025",
+    "fecha_pedido": "2026-08-19T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 35.0,
+    "costo_envio": 0.0,
+    "total": 35.0,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 72"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-08-19T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-08-19T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00073",
+    "cliente_id": "CLI0042",
+    "fecha_pedido": "2026-09-20T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 306.8,
+    "costo_envio": 4.9,
+    "total": 311.7,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 73"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-09-20T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-09-20T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00074",
+    "cliente_id": "CLI0059",
+    "fecha_pedido": "2026-09-21T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 534.9,
+    "costo_envio": 6.9,
+    "total": 541.8,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 74"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-09-21T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-09-21T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00075",
+    "cliente_id": "CLI0076",
+    "fecha_pedido": "2026-09-22T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 89.9,
+    "costo_envio": 0.0,
+    "total": 89.9,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 75"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-09-22T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-09-22T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00076",
+    "cliente_id": "CLI0093",
+    "fecha_pedido": "2026-09-23T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 297.7,
+    "costo_envio": 4.9,
+    "total": 302.6,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 76"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-09-23T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00077",
+    "cliente_id": "CLI0110",
+    "fecha_pedido": "2026-09-24T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.2,
+    "costo_envio": 6.9,
+    "total": 161.1,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 77"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-09-24T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-09-24T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00078",
+    "cliente_id": "CLI0007",
+    "fecha_pedido": "2026-09-25T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 24.5,
+    "costo_envio": 0.0,
+    "total": 24.5,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 78"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-09-25T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-09-25T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00079",
+    "cliente_id": "CLI0024",
+    "fecha_pedido": "2026-09-26T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 3,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 219.7,
+    "costo_envio": 4.9,
+    "total": 224.6,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 79"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-09-26T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-09-26T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00080",
+    "cliente_id": "CLI0041",
+    "fecha_pedido": "2026-09-27T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 3,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 1,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 2,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 398.5,
+    "costo_envio": 6.9,
+    "total": 405.4,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 80"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-09-27T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-09-27T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00081",
+    "cliente_id": "CLI0058",
+    "fecha_pedido": "2026-09-01T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 1,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 69.0,
+    "costo_envio": 0.0,
+    "total": 69.0,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 81"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-09-01T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00082",
+    "cliente_id": "CLI0075",
+    "fecha_pedido": "2026-10-02T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 2,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 3,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 536.8,
+    "costo_envio": 4.9,
+    "total": 541.7,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 82"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-10-02T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-10-02T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00083",
+    "cliente_id": "CLI0092",
+    "fecha_pedido": "2026-10-03T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 3,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 1,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 2,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 425.9,
+    "costo_envio": 6.9,
+    "total": 432.8,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 83"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-10-03T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-10-03T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00084",
+    "cliente_id": "CLI0109",
+    "fecha_pedido": "2026-10-04T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 1,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 19.9,
+    "costo_envio": 0.0,
+    "total": 19.9,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 84"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-10-04T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-10-04T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00085",
+    "cliente_id": "CLI0006",
+    "fecha_pedido": "2026-10-05T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 2,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.0,
+    "costo_envio": 4.9,
+    "total": 158.9,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 85"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-10-05T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-10-05T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00086",
+    "cliente_id": "CLI0023",
+    "fecha_pedido": "2026-10-06T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 3,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 292.9,
+    "costo_envio": 6.9,
+    "total": 299.8,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 86"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-10-06T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00087",
+    "cliente_id": "CLI0040",
+    "fecha_pedido": "2026-10-07T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 1,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 49.9,
+    "costo_envio": 0.0,
+    "total": 49.9,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 87"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-10-07T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-10-07T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00088",
+    "cliente_id": "CLI0057",
+    "fecha_pedido": "2026-10-08T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 2,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 407.7,
+    "costo_envio": 4.9,
+    "total": 412.6,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 88"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-10-08T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-10-08T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00089",
+    "cliente_id": "CLI0074",
+    "fecha_pedido": "2026-10-09T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 3,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 428.5,
+    "costo_envio": 6.9,
+    "total": 435.4,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 89"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-10-09T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-10-09T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00090",
+    "cliente_id": "CLI0091",
+    "fecha_pedido": "2026-10-10T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 1,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 119.0,
+    "costo_envio": 0.0,
+    "total": 119.0,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 90"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-10-10T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-10-10T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00091",
+    "cliente_id": "CLI0108",
+    "fecha_pedido": "2026-11-11T11:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 2,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 113.3,
+    "costo_envio": 4.9,
+    "total": 118.2,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 91"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-11-11T11:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00092",
+    "cliente_id": "CLI0005",
+    "fecha_pedido": "2026-11-12T12:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 3,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Lampara LED",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 208.3,
+    "costo_envio": 6.9,
+    "total": 215.2,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 92"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-11-12T12:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-11-12T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00093",
+    "cliente_id": "CLI0022",
+    "fecha_pedido": "2026-11-13T13:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 1,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 35.0,
+    "costo_envio": 0.0,
+    "total": 35.0,
+    "direccion_entrega": {
+      "distrito": "Miraflores",
+      "referencia": "Puerta principal 93"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-11-13T13:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-11-13T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00094",
+    "cliente_id": "CLI0039",
+    "fecha_pedido": "2026-11-14T14:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Lampara LED",
+        "cantidad": 2,
+        "precio_unitario": 49.9
+      },
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      }
+    ],
+    "subtotal": 306.8,
+    "costo_envio": 4.9,
+    "total": 311.7,
+    "direccion_entrega": {
+      "distrito": "Surco",
+      "referencia": "Puerta principal 94"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-11-14T14:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-11-14T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00095",
+    "cliente_id": "CLI0056",
+    "fecha_pedido": "2026-11-15T15:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Soporte para laptop",
+        "cantidad": 3,
+        "precio_unitario": 69.0
+      },
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      },
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      }
+    ],
+    "subtotal": 534.9,
+    "costo_envio": 6.9,
+    "total": 541.8,
+    "direccion_entrega": {
+      "distrito": "San Borja",
+      "referencia": "Puerta principal 95"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-11-15T15:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-11-15T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00096",
+    "cliente_id": "CLI0073",
+    "fecha_pedido": "2026-11-16T16:30:00Z",
+    "estado_codigo": "PENDIENTE",
+    "items": [
+      {
+        "producto": "Audifonos inalambricos",
+        "cantidad": 1,
+        "precio_unitario": 89.9
+      }
+    ],
+    "subtotal": 89.9,
+    "costo_envio": 0.0,
+    "total": 89.9,
+    "direccion_entrega": {
+      "distrito": "Chosica",
+      "referencia": "Puerta principal 96"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-11-16T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00097",
+    "cliente_id": "CLI0090",
+    "fecha_pedido": "2026-11-17T17:30:00Z",
+    "estado_codigo": "CONFIRMADO",
+    "items": [
+      {
+        "producto": "Cargador USB-C",
+        "cantidad": 2,
+        "precio_unitario": 119.0
+      },
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      }
+    ],
+    "subtotal": 297.7,
+    "costo_envio": 4.9,
+    "total": 302.6,
+    "direccion_entrega": {
+      "distrito": "Ate",
+      "referencia": "Puerta principal 97"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-11-17T17:30:00Z"
+      },
+      {
+        "estado": "CONFIRMADO",
+        "fecha": "2026-11-17T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00098",
+    "cliente_id": "CLI0107",
+    "fecha_pedido": "2026-11-18T18:30:00Z",
+    "estado_codigo": "EN_PREPARACION",
+    "items": [
+      {
+        "producto": "Botella termica",
+        "cantidad": 3,
+        "precio_unitario": 19.9
+      },
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      },
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      }
+    ],
+    "subtotal": 154.2,
+    "costo_envio": 6.9,
+    "total": 161.1,
+    "direccion_entrega": {
+      "distrito": "Santa Anita",
+      "referencia": "Puerta principal 98"
+    },
+    "metodo_pago": "EFECTIVO",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-11-18T18:30:00Z"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fecha": "2026-11-18T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00099",
+    "cliente_id": "CLI0004",
+    "fecha_pedido": "2026-11-19T19:30:00Z",
+    "estado_codigo": "EN_CAMINO",
+    "items": [
+      {
+        "producto": "Mochila urbana",
+        "cantidad": 1,
+        "precio_unitario": 24.5
+      }
+    ],
+    "subtotal": 24.5,
+    "costo_envio": 0.0,
+    "total": 24.5,
+    "direccion_entrega": {
+      "distrito": "La Molina",
+      "referencia": "Puerta principal 99"
+    },
+    "metodo_pago": "YAPE",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-11-19T19:30:00Z"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fecha": "2026-11-19T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "PED00100",
+    "cliente_id": "CLI0021",
+    "fecha_pedido": "2026-12-20T10:30:00Z",
+    "estado_codigo": "ENTREGADO",
+    "items": [
+      {
+        "producto": "Mouse inalambrico",
+        "cantidad": 2,
+        "precio_unitario": 35.0
+      },
+      {
+        "producto": "Teclado compacto",
+        "cantidad": 3,
+        "precio_unitario": 49.9
+      }
+    ],
+    "subtotal": 219.7,
+    "costo_envio": 4.9,
+    "total": 224.6,
+    "direccion_entrega": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Puerta principal 100"
+    },
+    "metodo_pago": "TARJETA",
+    "historial_estados": [
+      {
+        "estado": "PENDIENTE",
+        "fecha": "2026-12-20T10:30:00Z"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fecha": "2026-12-20T11:00:00Z"
+      }
+    ]
+  }
+]

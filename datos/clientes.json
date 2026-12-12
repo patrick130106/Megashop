@@ -1,0 +1,1442 @@
+[
+  {
+    "_id": "CLI0001",
+    "nombre": "Ana Quispe",
+    "correo": "cliente001@megashop.test",
+    "telefono": "910000001",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 1"
+    },
+    "fecha_registro": "2026-02-02T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0002",
+    "nombre": "Luis Garcia",
+    "correo": "cliente002@megashop.test",
+    "telefono": "910000002",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 2"
+    },
+    "fecha_registro": "2026-03-03T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0003",
+    "nombre": "Carla Perez",
+    "correo": "cliente003@megashop.test",
+    "telefono": "910000003",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 3"
+    },
+    "fecha_registro": "2026-04-04T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0004",
+    "nombre": "Diego Huaman",
+    "correo": "cliente004@megashop.test",
+    "telefono": "910000004",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 4"
+    },
+    "fecha_registro": "2026-05-05T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0005",
+    "nombre": "Maria Diaz",
+    "correo": "cliente005@megashop.test",
+    "telefono": "910000005",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 5"
+    },
+    "fecha_registro": "2026-06-06T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0006",
+    "nombre": "Jose Vargas",
+    "correo": "cliente006@megashop.test",
+    "telefono": "910000006",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 6"
+    },
+    "fecha_registro": "2026-07-07T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0007",
+    "nombre": "Lucia Quispe",
+    "correo": "cliente007@megashop.test",
+    "telefono": "910000007",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 7"
+    },
+    "fecha_registro": "2026-08-08T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0008",
+    "nombre": "Andres Garcia",
+    "correo": "cliente008@megashop.test",
+    "telefono": "910000008",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 8"
+    },
+    "fecha_registro": "2026-09-09T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0009",
+    "nombre": "Valeria Perez",
+    "correo": "cliente009@megashop.test",
+    "telefono": "910000009",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 9"
+    },
+    "fecha_registro": "2026-10-10T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0010",
+    "nombre": "Pedro Huaman",
+    "correo": "cliente010@megashop.test",
+    "telefono": "910000010",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 10"
+    },
+    "fecha_registro": "2026-11-11T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0011",
+    "nombre": "Ana Diaz",
+    "correo": "cliente011@megashop.test",
+    "telefono": "910000011",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 11"
+    },
+    "fecha_registro": "2026-12-12T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0012",
+    "nombre": "Luis Vargas",
+    "correo": "cliente012@megashop.test",
+    "telefono": "910000012",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 12"
+    },
+    "fecha_registro": "2026-01-13T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0013",
+    "nombre": "Carla Quispe",
+    "correo": "cliente013@megashop.test",
+    "telefono": "910000013",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 13"
+    },
+    "fecha_registro": "2026-02-14T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0014",
+    "nombre": "Diego Garcia",
+    "correo": "cliente014@megashop.test",
+    "telefono": "910000014",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 14"
+    },
+    "fecha_registro": "2026-03-15T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0015",
+    "nombre": "Maria Perez",
+    "correo": "cliente015@megashop.test",
+    "telefono": "910000015",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 15"
+    },
+    "fecha_registro": "2026-04-16T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0016",
+    "nombre": "Jose Huaman",
+    "correo": "cliente016@megashop.test",
+    "telefono": "910000016",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 16"
+    },
+    "fecha_registro": "2026-05-17T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0017",
+    "nombre": "Lucia Diaz",
+    "correo": "cliente017@megashop.test",
+    "telefono": "910000017",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 17"
+    },
+    "fecha_registro": "2026-06-18T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0018",
+    "nombre": "Andres Vargas",
+    "correo": "cliente018@megashop.test",
+    "telefono": "910000018",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 18"
+    },
+    "fecha_registro": "2026-07-19T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0019",
+    "nombre": "Valeria Quispe",
+    "correo": "cliente019@megashop.test",
+    "telefono": "910000019",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 19"
+    },
+    "fecha_registro": "2026-08-20T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0020",
+    "nombre": "Pedro Garcia",
+    "correo": "cliente020@megashop.test",
+    "telefono": "910000020",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 20"
+    },
+    "fecha_registro": "2026-09-21T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0021",
+    "nombre": "Ana Perez",
+    "correo": "cliente021@megashop.test",
+    "telefono": "910000021",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 21"
+    },
+    "fecha_registro": "2026-10-22T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0022",
+    "nombre": "Luis Huaman",
+    "correo": "cliente022@megashop.test",
+    "telefono": "910000022",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 22"
+    },
+    "fecha_registro": "2026-11-23T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0023",
+    "nombre": "Carla Diaz",
+    "correo": "cliente023@megashop.test",
+    "telefono": "910000023",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 23"
+    },
+    "fecha_registro": "2026-12-24T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0024",
+    "nombre": "Diego Vargas",
+    "correo": "cliente024@megashop.test",
+    "telefono": "910000024",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 24"
+    },
+    "fecha_registro": "2026-01-25T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0025",
+    "nombre": "Maria Quispe",
+    "correo": "cliente025@megashop.test",
+    "telefono": "910000025",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 25"
+    },
+    "fecha_registro": "2026-02-26T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0026",
+    "nombre": "Jose Garcia",
+    "correo": "cliente026@megashop.test",
+    "telefono": "910000026",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 26"
+    },
+    "fecha_registro": "2026-03-27T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0027",
+    "nombre": "Lucia Perez",
+    "correo": "cliente027@megashop.test",
+    "telefono": "910000027",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 27"
+    },
+    "fecha_registro": "2026-04-01T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0028",
+    "nombre": "Andres Huaman",
+    "correo": "cliente028@megashop.test",
+    "telefono": "910000028",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 28"
+    },
+    "fecha_registro": "2026-05-02T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0029",
+    "nombre": "Valeria Diaz",
+    "correo": "cliente029@megashop.test",
+    "telefono": "910000029",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 29"
+    },
+    "fecha_registro": "2026-06-03T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0030",
+    "nombre": "Pedro Vargas",
+    "correo": "cliente030@megashop.test",
+    "telefono": "910000030",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 30"
+    },
+    "fecha_registro": "2026-07-04T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0031",
+    "nombre": "Ana Quispe",
+    "correo": "cliente031@megashop.test",
+    "telefono": "910000031",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 31"
+    },
+    "fecha_registro": "2026-08-05T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0032",
+    "nombre": "Luis Garcia",
+    "correo": "cliente032@megashop.test",
+    "telefono": "910000032",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 32"
+    },
+    "fecha_registro": "2026-09-06T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0033",
+    "nombre": "Carla Perez",
+    "correo": "cliente033@megashop.test",
+    "telefono": "910000033",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 33"
+    },
+    "fecha_registro": "2026-10-07T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0034",
+    "nombre": "Diego Huaman",
+    "correo": "cliente034@megashop.test",
+    "telefono": "910000034",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 34"
+    },
+    "fecha_registro": "2026-11-08T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0035",
+    "nombre": "Maria Diaz",
+    "correo": "cliente035@megashop.test",
+    "telefono": "910000035",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 35"
+    },
+    "fecha_registro": "2026-12-09T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0036",
+    "nombre": "Jose Vargas",
+    "correo": "cliente036@megashop.test",
+    "telefono": "910000036",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 36"
+    },
+    "fecha_registro": "2026-01-10T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0037",
+    "nombre": "Lucia Quispe",
+    "correo": "cliente037@megashop.test",
+    "telefono": "910000037",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 37"
+    },
+    "fecha_registro": "2026-02-11T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0038",
+    "nombre": "Andres Garcia",
+    "correo": "cliente038@megashop.test",
+    "telefono": "910000038",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 38"
+    },
+    "fecha_registro": "2026-03-12T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0039",
+    "nombre": "Valeria Perez",
+    "correo": "cliente039@megashop.test",
+    "telefono": "910000039",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 39"
+    },
+    "fecha_registro": "2026-04-13T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0040",
+    "nombre": "Pedro Huaman",
+    "correo": "cliente040@megashop.test",
+    "telefono": "910000040",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 40"
+    },
+    "fecha_registro": "2026-05-14T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0041",
+    "nombre": "Ana Diaz",
+    "correo": "cliente041@megashop.test",
+    "telefono": "910000041",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 41"
+    },
+    "fecha_registro": "2026-06-15T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0042",
+    "nombre": "Luis Vargas",
+    "correo": "cliente042@megashop.test",
+    "telefono": "910000042",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 42"
+    },
+    "fecha_registro": "2026-07-16T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0043",
+    "nombre": "Carla Quispe",
+    "correo": "cliente043@megashop.test",
+    "telefono": "910000043",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 43"
+    },
+    "fecha_registro": "2026-08-17T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0044",
+    "nombre": "Diego Garcia",
+    "correo": "cliente044@megashop.test",
+    "telefono": "910000044",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 44"
+    },
+    "fecha_registro": "2026-09-18T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0045",
+    "nombre": "Maria Perez",
+    "correo": "cliente045@megashop.test",
+    "telefono": "910000045",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 45"
+    },
+    "fecha_registro": "2026-10-19T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0046",
+    "nombre": "Jose Huaman",
+    "correo": "cliente046@megashop.test",
+    "telefono": "910000046",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 46"
+    },
+    "fecha_registro": "2026-11-20T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0047",
+    "nombre": "Lucia Diaz",
+    "correo": "cliente047@megashop.test",
+    "telefono": "910000047",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 47"
+    },
+    "fecha_registro": "2026-12-21T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0048",
+    "nombre": "Andres Vargas",
+    "correo": "cliente048@megashop.test",
+    "telefono": "910000048",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 48"
+    },
+    "fecha_registro": "2026-01-22T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0049",
+    "nombre": "Valeria Quispe",
+    "correo": "cliente049@megashop.test",
+    "telefono": "910000049",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 49"
+    },
+    "fecha_registro": "2026-02-23T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0050",
+    "nombre": "Pedro Garcia",
+    "correo": "cliente050@megashop.test",
+    "telefono": "910000050",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 50"
+    },
+    "fecha_registro": "2026-03-24T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0051",
+    "nombre": "Ana Perez",
+    "correo": "cliente051@megashop.test",
+    "telefono": "910000051",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 51"
+    },
+    "fecha_registro": "2026-04-25T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0052",
+    "nombre": "Luis Huaman",
+    "correo": "cliente052@megashop.test",
+    "telefono": "910000052",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 52"
+    },
+    "fecha_registro": "2026-05-26T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0053",
+    "nombre": "Carla Diaz",
+    "correo": "cliente053@megashop.test",
+    "telefono": "910000053",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 53"
+    },
+    "fecha_registro": "2026-06-27T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0054",
+    "nombre": "Diego Vargas",
+    "correo": "cliente054@megashop.test",
+    "telefono": "910000054",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 54"
+    },
+    "fecha_registro": "2026-07-01T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0055",
+    "nombre": "Maria Quispe",
+    "correo": "cliente055@megashop.test",
+    "telefono": "910000055",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 55"
+    },
+    "fecha_registro": "2026-08-02T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0056",
+    "nombre": "Jose Garcia",
+    "correo": "cliente056@megashop.test",
+    "telefono": "910000056",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 56"
+    },
+    "fecha_registro": "2026-09-03T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0057",
+    "nombre": "Lucia Perez",
+    "correo": "cliente057@megashop.test",
+    "telefono": "910000057",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 57"
+    },
+    "fecha_registro": "2026-10-04T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0058",
+    "nombre": "Andres Huaman",
+    "correo": "cliente058@megashop.test",
+    "telefono": "910000058",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 58"
+    },
+    "fecha_registro": "2026-11-05T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0059",
+    "nombre": "Valeria Diaz",
+    "correo": "cliente059@megashop.test",
+    "telefono": "910000059",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 59"
+    },
+    "fecha_registro": "2026-12-06T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0060",
+    "nombre": "Pedro Vargas",
+    "correo": "cliente060@megashop.test",
+    "telefono": "910000060",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 60"
+    },
+    "fecha_registro": "2026-01-07T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0061",
+    "nombre": "Ana Quispe",
+    "correo": "cliente061@megashop.test",
+    "telefono": "910000061",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 61"
+    },
+    "fecha_registro": "2026-02-08T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0062",
+    "nombre": "Luis Garcia",
+    "correo": "cliente062@megashop.test",
+    "telefono": "910000062",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 62"
+    },
+    "fecha_registro": "2026-03-09T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0063",
+    "nombre": "Carla Perez",
+    "correo": "cliente063@megashop.test",
+    "telefono": "910000063",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 63"
+    },
+    "fecha_registro": "2026-04-10T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0064",
+    "nombre": "Diego Huaman",
+    "correo": "cliente064@megashop.test",
+    "telefono": "910000064",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 64"
+    },
+    "fecha_registro": "2026-05-11T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0065",
+    "nombre": "Maria Diaz",
+    "correo": "cliente065@megashop.test",
+    "telefono": "910000065",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 65"
+    },
+    "fecha_registro": "2026-06-12T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0066",
+    "nombre": "Jose Vargas",
+    "correo": "cliente066@megashop.test",
+    "telefono": "910000066",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 66"
+    },
+    "fecha_registro": "2026-07-13T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0067",
+    "nombre": "Lucia Quispe",
+    "correo": "cliente067@megashop.test",
+    "telefono": "910000067",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 67"
+    },
+    "fecha_registro": "2026-08-14T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0068",
+    "nombre": "Andres Garcia",
+    "correo": "cliente068@megashop.test",
+    "telefono": "910000068",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 68"
+    },
+    "fecha_registro": "2026-09-15T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0069",
+    "nombre": "Valeria Perez",
+    "correo": "cliente069@megashop.test",
+    "telefono": "910000069",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 69"
+    },
+    "fecha_registro": "2026-10-16T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0070",
+    "nombre": "Pedro Huaman",
+    "correo": "cliente070@megashop.test",
+    "telefono": "910000070",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 70"
+    },
+    "fecha_registro": "2026-11-17T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0071",
+    "nombre": "Ana Diaz",
+    "correo": "cliente071@megashop.test",
+    "telefono": "910000071",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 71"
+    },
+    "fecha_registro": "2026-12-18T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0072",
+    "nombre": "Luis Vargas",
+    "correo": "cliente072@megashop.test",
+    "telefono": "910000072",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 72"
+    },
+    "fecha_registro": "2026-01-19T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0073",
+    "nombre": "Carla Quispe",
+    "correo": "cliente073@megashop.test",
+    "telefono": "910000073",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 73"
+    },
+    "fecha_registro": "2026-02-20T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0074",
+    "nombre": "Diego Garcia",
+    "correo": "cliente074@megashop.test",
+    "telefono": "910000074",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 74"
+    },
+    "fecha_registro": "2026-03-21T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0075",
+    "nombre": "Maria Perez",
+    "correo": "cliente075@megashop.test",
+    "telefono": "910000075",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 75"
+    },
+    "fecha_registro": "2026-04-22T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0076",
+    "nombre": "Jose Huaman",
+    "correo": "cliente076@megashop.test",
+    "telefono": "910000076",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 76"
+    },
+    "fecha_registro": "2026-05-23T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0077",
+    "nombre": "Lucia Diaz",
+    "correo": "cliente077@megashop.test",
+    "telefono": "910000077",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 77"
+    },
+    "fecha_registro": "2026-06-24T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0078",
+    "nombre": "Andres Vargas",
+    "correo": "cliente078@megashop.test",
+    "telefono": "910000078",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 78"
+    },
+    "fecha_registro": "2026-07-25T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0079",
+    "nombre": "Valeria Quispe",
+    "correo": "cliente079@megashop.test",
+    "telefono": "910000079",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 79"
+    },
+    "fecha_registro": "2026-08-26T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0080",
+    "nombre": "Pedro Garcia",
+    "correo": "cliente080@megashop.test",
+    "telefono": "910000080",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 80"
+    },
+    "fecha_registro": "2026-09-27T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0081",
+    "nombre": "Ana Perez",
+    "correo": "cliente081@megashop.test",
+    "telefono": "910000081",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 81"
+    },
+    "fecha_registro": "2026-10-01T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0082",
+    "nombre": "Luis Huaman",
+    "correo": "cliente082@megashop.test",
+    "telefono": "910000082",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 82"
+    },
+    "fecha_registro": "2026-11-02T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0083",
+    "nombre": "Carla Diaz",
+    "correo": "cliente083@megashop.test",
+    "telefono": "910000083",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 83"
+    },
+    "fecha_registro": "2026-12-03T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0084",
+    "nombre": "Diego Vargas",
+    "correo": "cliente084@megashop.test",
+    "telefono": "910000084",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 84"
+    },
+    "fecha_registro": "2026-01-04T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0085",
+    "nombre": "Maria Quispe",
+    "correo": "cliente085@megashop.test",
+    "telefono": "910000085",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 85"
+    },
+    "fecha_registro": "2026-02-05T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0086",
+    "nombre": "Jose Garcia",
+    "correo": "cliente086@megashop.test",
+    "telefono": "910000086",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 86"
+    },
+    "fecha_registro": "2026-03-06T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0087",
+    "nombre": "Lucia Perez",
+    "correo": "cliente087@megashop.test",
+    "telefono": "910000087",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 87"
+    },
+    "fecha_registro": "2026-04-07T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0088",
+    "nombre": "Andres Huaman",
+    "correo": "cliente088@megashop.test",
+    "telefono": "910000088",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 88"
+    },
+    "fecha_registro": "2026-05-08T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0089",
+    "nombre": "Valeria Diaz",
+    "correo": "cliente089@megashop.test",
+    "telefono": "910000089",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 89"
+    },
+    "fecha_registro": "2026-06-09T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0090",
+    "nombre": "Pedro Vargas",
+    "correo": "cliente090@megashop.test",
+    "telefono": "910000090",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 90"
+    },
+    "fecha_registro": "2026-07-10T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0091",
+    "nombre": "Ana Quispe",
+    "correo": "cliente091@megashop.test",
+    "telefono": "910000091",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 91"
+    },
+    "fecha_registro": "2026-08-11T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0092",
+    "nombre": "Luis Garcia",
+    "correo": "cliente092@megashop.test",
+    "telefono": "910000092",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 92"
+    },
+    "fecha_registro": "2026-09-12T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0093",
+    "nombre": "Carla Perez",
+    "correo": "cliente093@megashop.test",
+    "telefono": "910000093",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 93"
+    },
+    "fecha_registro": "2026-10-13T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0094",
+    "nombre": "Diego Huaman",
+    "correo": "cliente094@megashop.test",
+    "telefono": "910000094",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 94"
+    },
+    "fecha_registro": "2026-11-14T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0095",
+    "nombre": "Maria Diaz",
+    "correo": "cliente095@megashop.test",
+    "telefono": "910000095",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 95"
+    },
+    "fecha_registro": "2026-12-15T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0096",
+    "nombre": "Jose Vargas",
+    "correo": "cliente096@megashop.test",
+    "telefono": "910000096",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 96"
+    },
+    "fecha_registro": "2026-01-16T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0097",
+    "nombre": "Lucia Quispe",
+    "correo": "cliente097@megashop.test",
+    "telefono": "910000097",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 97"
+    },
+    "fecha_registro": "2026-02-17T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0098",
+    "nombre": "Andres Garcia",
+    "correo": "cliente098@megashop.test",
+    "telefono": "910000098",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 98"
+    },
+    "fecha_registro": "2026-03-18T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0099",
+    "nombre": "Valeria Perez",
+    "correo": "cliente099@megashop.test",
+    "telefono": "910000099",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 99"
+    },
+    "fecha_registro": "2026-04-19T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0100",
+    "nombre": "Pedro Huaman",
+    "correo": "cliente100@megashop.test",
+    "telefono": "910000100",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 100"
+    },
+    "fecha_registro": "2026-05-20T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0101",
+    "nombre": "Ana Diaz",
+    "correo": "cliente101@megashop.test",
+    "telefono": "910000101",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 101"
+    },
+    "fecha_registro": "2026-06-21T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0102",
+    "nombre": "Luis Vargas",
+    "correo": "cliente102@megashop.test",
+    "telefono": "910000102",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 102"
+    },
+    "fecha_registro": "2026-07-22T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0103",
+    "nombre": "Carla Quispe",
+    "correo": "cliente103@megashop.test",
+    "telefono": "910000103",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 103"
+    },
+    "fecha_registro": "2026-08-23T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0104",
+    "nombre": "Diego Garcia",
+    "correo": "cliente104@megashop.test",
+    "telefono": "910000104",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 104"
+    },
+    "fecha_registro": "2026-09-24T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0105",
+    "nombre": "Maria Perez",
+    "correo": "cliente105@megashop.test",
+    "telefono": "910000105",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 105"
+    },
+    "fecha_registro": "2026-10-25T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0106",
+    "nombre": "Jose Huaman",
+    "correo": "cliente106@megashop.test",
+    "telefono": "910000106",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 106"
+    },
+    "fecha_registro": "2026-11-26T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0107",
+    "nombre": "Lucia Diaz",
+    "correo": "cliente107@megashop.test",
+    "telefono": "910000107",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 107"
+    },
+    "fecha_registro": "2026-12-27T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0108",
+    "nombre": "Andres Vargas",
+    "correo": "cliente108@megashop.test",
+    "telefono": "910000108",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 108"
+    },
+    "fecha_registro": "2026-01-01T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0109",
+    "nombre": "Valeria Quispe",
+    "correo": "cliente109@megashop.test",
+    "telefono": "910000109",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 109"
+    },
+    "fecha_registro": "2026-02-02T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0110",
+    "nombre": "Pedro Garcia",
+    "correo": "cliente110@megashop.test",
+    "telefono": "910000110",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 110"
+    },
+    "fecha_registro": "2026-03-03T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0111",
+    "nombre": "Ana Perez",
+    "correo": "cliente111@megashop.test",
+    "telefono": "910000111",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 111"
+    },
+    "fecha_registro": "2026-04-04T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0112",
+    "nombre": "Luis Huaman",
+    "correo": "cliente112@megashop.test",
+    "telefono": "910000112",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 112"
+    },
+    "fecha_registro": "2026-05-05T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0113",
+    "nombre": "Carla Diaz",
+    "correo": "cliente113@megashop.test",
+    "telefono": "910000113",
+    "direccion": {
+      "distrito": "Chosica",
+      "referencia": "Referencia 113"
+    },
+    "fecha_registro": "2026-06-06T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0114",
+    "nombre": "Diego Vargas",
+    "correo": "cliente114@megashop.test",
+    "telefono": "910000114",
+    "direccion": {
+      "distrito": "Ate",
+      "referencia": "Referencia 114"
+    },
+    "fecha_registro": "2026-07-07T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0115",
+    "nombre": "Maria Quispe",
+    "correo": "cliente115@megashop.test",
+    "telefono": "910000115",
+    "direccion": {
+      "distrito": "Santa Anita",
+      "referencia": "Referencia 115"
+    },
+    "fecha_registro": "2026-08-08T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0116",
+    "nombre": "Jose Garcia",
+    "correo": "cliente116@megashop.test",
+    "telefono": "910000116",
+    "direccion": {
+      "distrito": "La Molina",
+      "referencia": "Referencia 116"
+    },
+    "fecha_registro": "2026-09-09T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0117",
+    "nombre": "Lucia Perez",
+    "correo": "cliente117@megashop.test",
+    "telefono": "910000117",
+    "direccion": {
+      "distrito": "San Juan de Lurigancho",
+      "referencia": "Referencia 117"
+    },
+    "fecha_registro": "2026-10-10T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0118",
+    "nombre": "Andres Huaman",
+    "correo": "cliente118@megashop.test",
+    "telefono": "910000118",
+    "direccion": {
+      "distrito": "Miraflores",
+      "referencia": "Referencia 118"
+    },
+    "fecha_registro": "2026-11-11T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0119",
+    "nombre": "Valeria Diaz",
+    "correo": "cliente119@megashop.test",
+    "telefono": "910000119",
+    "direccion": {
+      "distrito": "Surco",
+      "referencia": "Referencia 119"
+    },
+    "fecha_registro": "2026-12-12T10:00:00Z",
+    "activo": true
+  },
+  {
+    "_id": "CLI0120",
+    "nombre": "Pedro Vargas",
+    "correo": "cliente120@megashop.test",
+    "telefono": "910000120",
+    "direccion": {
+      "distrito": "San Borja",
+      "referencia": "Referencia 120"
+    },
+    "fecha_registro": "2026-01-13T10:00:00Z",
+    "activo": true
+  }
+]

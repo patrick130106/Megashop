@@ -1,0 +1,37 @@
+[
+  {
+    "_id": "EST01",
+    "codigo": "PENDIENTE",
+    "descripcion": "Pedido recibido y pendiente de confirmacion",
+    "orden": 1,
+    "terminal": false
+  },
+  {
+    "_id": "EST02",
+    "codigo": "CONFIRMADO",
+    "descripcion": "Pedido confirmado por la tienda",
+    "orden": 2,
+    "terminal": false
+  },
+  {
+    "_id": "EST03",
+    "codigo": "EN_PREPARACION",
+    "descripcion": "Productos en preparacion",
+    "orden": 3,
+    "terminal": false
+  },
+  {
+    "_id": "EST04",
+    "codigo": "EN_CAMINO",
+    "descripcion": "Pedido despachado al cliente",
+    "orden": 4,
+    "terminal": false
+  },
+  {
+    "_id": "EST05",
+    "codigo": "ENTREGADO",
+    "descripcion": "Pedido entregado correctamente",
+    "orden": 5,
+    "terminal": true
+  }
+]

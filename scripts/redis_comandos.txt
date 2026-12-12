@@ -1,0 +1,40 @@
+# MEGASHOP | Redis CLI
+# Entrar: docker exec -it megashop-redis redis-cli
+# Redis es caché/estado efímero; MongoDB conserva la fuente maestra.
+# Ejecutar cada bloque en orden. Los prefijos evitan colisiones.
+
+# A. SET / GET: sesión temporal con expiración de 30 minutos.
+SET megashop:sesion:CLI0018 "token-demo-CLI0018" EX 1800
+GET megashop:sesion:CLI0018
+TTL megashop:sesion:CLI0018
+
+# B. HASH: resumen rápido de pedido (campos consultables individualmente).
+HSET megashop:pedido:PED00001 cliente_id CLI0018 estado EN_CAMINO total 149.70 distrito Ate
+HGETALL megashop:pedido:PED00001
+HGET megashop:pedido:PED00001 estado
+EXPIRE megashop:pedido:PED00001 3600
+TTL megashop:pedido:PED00001
+
+# C. HASH: perfil/resumen de cliente cacheado.
+HSET megashop:cliente:CLI0018 nombre "Cliente de demostracion" pedidos_total 1 ultima_compra "2026-04-02"
+HGETALL megashop:cliente:CLI0018
+EXPIRE megashop:cliente:CLI0018 3600
+
+# D. Contador de consultas / actividad (INCR es atómico).
+INCR megashop:metricas:consultas
+GET megashop:metricas:consultas
+EXPIRE megashop:metricas:consultas 86400
+
+# E. Comprobar claves, inspeccionar y eliminar la sesión.
+EXISTS megashop:sesion:CLI0018
+SCAN 0 MATCH megashop:* COUNT 100
+DEL megashop:sesion:CLI0018
+GET megashop:sesion:CLI0018
+
+# F. Invalidación de caché después de modificar el pedido en MongoDB.
+DEL megashop:pedido:PED00001
+DEL megashop:cliente:CLI0018
+
+# NOTA DE CONSISTENCIA:
+# 1) escribir primero en MongoDB; 2) invalidar/actualizar caché Redis.
+# En producción usar TTL, estrategia cache-aside y protección contra stampede.
