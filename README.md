@@ -13,6 +13,7 @@ Resolver los problemas de duplicidad, inconsistencia y lentitud del caso Megasho
 - `documentacion/Informe_Tecnico_Megashop.pdf`: informe técnico (máximo 5 páginas).
 - `documentacion/Presentacion_Megashop.pptx`: sustentación (10 diapositivas).
 - `documentacion/Guion_Video_5_minutos.md`: guía de grabación y evidencias.
+- `LINK DE VIDEO DE EXPOSICION`: https://drive.google.com/file/d/1zfTPYQCzvxv97X3QeDIffGWyqeQV52Rf/view?usp=sharing
 
 ## 3. Requisitos
 Docker Desktop con Docker Compose v2. Los clientes `mongosh` y `redis-cli` pueden ejecutarse dentro de los contenedores, por lo que no es obligatorio instalarlos localmente.
